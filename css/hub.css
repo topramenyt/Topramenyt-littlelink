@@ -150,6 +150,11 @@ h1 {
 	box-shadow: 0 8px 22px rgba(255, 255, 255, 0.32);
 }
 
+.button-stack .button-tiktok:hover,
+.button-stack .button-tiktok:focus-visible {
+	box-shadow: 0 8px 22px rgba(238, 29, 82, 0.42);
+}
+
 .button-stack .button-default:hover,
 .button-stack .button-default:focus-visible {
 	box-shadow: 0 8px 22px rgba(37, 99, 235, 0.42);
