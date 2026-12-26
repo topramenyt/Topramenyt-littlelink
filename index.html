@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+
+<!--
+  TopRamenYT streamer hub, built on LittleLink (https://littlelink.io, MIT license).
+  Theme is forced dark: class="theme-dark" on the html tag.
+-->
+
+<html class="theme-dark" lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>TopRamenYT</title>
+    <link rel="icon" href="favicon.ico" sizes="32x32">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="apple-touch-icon" href="images/avatar.png">
+
+    <meta name="description" content="TopRamenYT on Twitch. Variety streamer playing roguelike deckbuilders, MOBAs, and the occasional shooter. Come drink some brewskies and watch me play.">
+
+    <link rel="canonical" href="https://topramenyt.com/">
+
+    <meta name="author" content="TopRamenYT">
+
+    <meta name="theme-color" content="#121212">
+
+    <!-- Social sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="TopRamenYT">
+    <meta property="og:title" content="TopRamenYT">
+    <meta property="og:description" content="Variety streamer playing roguelike deckbuilders, MOBAs, and the occasional shooter. Come drink some brewskies and watch me play.">
+    <meta property="og:url" content="https://topramenyt.com/">
+    <meta property="og:image" content="https://topramenyt.com/images/avatar.png">
+    <meta property="og:image:width" content="300">
+    <meta property="og:image:height" content="300">
+    <meta property="og:image:alt" content="TopRamenYT logo: a bowl of ramen wearing glasses">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="TopRamenYT">
+    <meta name="twitter:description" content="Variety streamer playing roguelike deckbuilders, MOBAs, and the occasional shooter. Come drink some brewskies and watch me play.">
+    <meta name="twitter:image" content="https://topramenyt.com/images/avatar.png">
+
+    <!-- Font Preloads -->
+    <link rel="preload" href="fonts/open-sans-v34-vietnamese_latin-ext_latin_hebrew_greek-ext_greek_cyrillic-ext_cyrillic-regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/open-sans-v34-vietnamese_latin-ext_latin_hebrew_greek-ext_greek_cyrillic-ext_cyrillic-700.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/open-sans-v34-vietnamese_latin-ext_latin_hebrew_greek-ext_greek_cyrillic-ext_cyrillic-800.woff2" as="font" type="font/woff2" crossorigin>
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/brands.css">
+    <link rel="stylesheet" href="css/hub.css">
+
+  </head>
+
+<body>
+
+    <div class="container">
+        <div class="column">
+          <main>
+
+            <!-- Avatar: Andy's public Twitch profile picture -->
+            <img class="avatar avatar--soft" src="images/avatar.png" srcset="images/avatar.png 1x, images/avatar@2x.png 2x" alt="TopRamenYT logo: a bowl of ramen wearing glasses" width="128" height="128" fetchpriority="high">
+
+            <h1>TopRamenYT</h1>
+
+            <p class="bio">Variety streamer. Roguelike deckbuilders, MOBAs, and the occasional shooter. Come drink some brewskies and watch me play.</p>
+
+            <nav class="button-stack" aria-label="Links">
+
+              <!-- Twitch -->
+              <a class="button button-twitch" href="https://www.twitch.tv/topramenyt" target="_blank" rel="noopener"><img class="icon" aria-hidden="true" src="images/icons/twitch.svg" alt="">Watch on Twitch</a>
+
+              <!-- Email / Contact -->
+              <a class="button button-default" href="mailto:contact@topramenyt.com"><img class="icon" aria-hidden="true" src="images/icons/generic-email.svg" alt="">Email / Contact</a>
+
+            </nav>
+
+            <!--
+              STREAM SCHEDULE
+              To update, edit the lines between the START and END markers below.
+              Each row looks like:
+                <li><span class="day">Tuesday</span><span class="time">7:00 PM PT</span></li>
+              When there are no set days yet, leave the single note line in place.
+            -->
+            <section class="schedule" aria-labelledby="schedule-heading">
+              <h2 id="schedule-heading">Stream Schedule</h2>
+              <ul class="schedule-list">
+                <!-- SCHEDULE START -->
+                <li class="schedule-note">Schedule updates live here. Follow on Twitch for go-live alerts.</li>
+                <!-- SCHEDULE END -->
+              </ul>
+            </section>
+
+          </main>
+
+      <footer>
+        <a href="https://www.twitch.tv/topramenyt" target="_blank" rel="noopener">twitch.tv/topramenyt</a>
+      </footer>
+
+    </div>
+  </div>
+
+</body>
+
+</html>
