@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" fill="none" preserveAspectRatio="xMidYMid slice">
+  <!-- HUD corner brackets -->
+  <g stroke="#38BDF8" stroke-width="1.6" stroke-linecap="square" opacity="0.10">
+    <path d="M48 118V48h70"/>
+    <path d="M48 78h28"/>
+    <path d="M78 48v28"/>
+    <path d="M1392 118V48h-70"/>
+    <path d="M1392 78h-28"/>
+    <path d="M1362 48v28"/>
+    <path d="M48 782v70h70"/>
+    <path d="M48 822h28"/>
+    <path d="M78 852v-28"/>
+    <path d="M1392 782v70h-70"/>
+    <path d="M1392 822h-28"/>
+    <path d="M1362 852v-28"/>
+  </g>
+  <g stroke="#9146FF" stroke-width="1.4" opacity="0.09">
+    <path d="M132 48h46l10 10"/>
+    <path d="M1308 48h-46l-10 10"/>
+    <path d="M132 852h46l10-10"/>
+    <path d="M1308 852h-46l-10-10"/>
+    <circle cx="188" cy="58" r="3"/>
+    <circle cx="1252" cy="58" r="3"/>
+    <circle cx="188" cy="842" r="3"/>
+    <circle cx="1252" cy="842" r="3"/>
+  </g>
+
+  <!-- Hex / circuit accents -->
+  <g stroke="#38BDF8" stroke-width="1.3" opacity="0.09">
+    <polygon points="168,168 196,184 196,216 168,232 140,216 140,184"/>
+    <polygon points="1272,168 1300,184 1300,216 1272,232 1244,216 1244,184"/>
+    <polygon points="168,668 196,684 196,716 168,732 140,716 140,684"/>
+    <polygon points="1272,668 1300,684 1300,716 1272,732 1244,716 1244,684"/>
+    <path d="M196 200h54v-36h40"/>
+    <path d="M1244 200h-54v-36h-40"/>
+    <path d="M196 700h54v36h40"/>
+    <path d="M1244 700h-54v36h-40"/>
+  </g>
+  <g stroke="#9146FF" stroke-width="1.2" opacity="0.08">
+    <polygon points="248,248 268,260 268,284 248,296 228,284 228,260"/>
+    <polygon points="1192,248 1212,260 1212,284 1192,296 1172,284 1172,260"/>
+    <polygon points="248,604 268,616 268,640 248,652 228,640 228,616"/>
+    <polygon points="1192,604 1212,616 1212,640 1192,652 1172,640 1172,616"/>
+  </g>
+
+  <!-- Fanned deckbuilder cards, left -->
+  <g stroke="#9146FF" stroke-width="1.7" opacity="0.10">
+    <rect x="118" y="318" width="92" height="132" rx="8" transform="rotate(-22 164 384)"/>
+    <rect x="148" y="308" width="92" height="132" rx="8" transform="rotate(-10 194 374)"/>
+    <rect x="180" y="304" width="92" height="132" rx="8" transform="rotate(4 226 370)"/>
+    <path d="M206 338h40" transform="rotate(4 226 370)"/>
+    <path d="M206 400h28" transform="rotate(4 226 370)"/>
+  </g>
+  <g stroke="#38BDF8" stroke-width="1.4" opacity="0.09">
+    <rect x="132" y="328" width="64" height="18" rx="3" transform="rotate(-22 164 384)"/>
+    <rect x="162" y="318" width="64" height="18" rx="3" transform="rotate(-10 194 374)"/>
+    <rect x="194" y="314" width="64" height="18" rx="3" transform="rotate(4 226 370)"/>
+  </g>
+
+  <!-- Fanned deckbuilder cards, right -->
+  <g stroke="#38BDF8" stroke-width="1.7" opacity="0.10">
+    <rect x="1168" y="470" width="92" height="132" rx="8" transform="rotate(20 1214 536)"/>
+    <rect x="1198" y="460" width="92" height="132" rx="8" transform="rotate(8 1244 526)"/>
+    <rect x="1228" y="456" width="92" height="132" rx="8" transform="rotate(-6 1274 522)"/>
+    <path d="M1254 490h40" transform="rotate(-6 1274 522)"/>
+    <path d="M1254 552h28" transform="rotate(-6 1274 522)"/>
+  </g>
+  <g stroke="#9146FF" stroke-width="1.4" opacity="0.09">
+    <rect x="1182" y="480" width="64" height="18" rx="3" transform="rotate(20 1214 536)"/>
+    <rect x="1212" y="470" width="64" height="18" rx="3" transform="rotate(8 1244 526)"/>
+    <rect x="1242" y="466" width="64" height="18" rx="3" transform="rotate(-6 1274 522)"/>
+  </g>
+
+  <!-- Center-band motifs so the watermark still reads on narrow screens -->
+  <g stroke="#9146FF" stroke-width="1.6" opacity="0.10">
+    <rect x="628" y="36" width="70" height="100" rx="7" transform="rotate(-16 663 86)"/>
+    <rect x="656" y="30" width="70" height="100" rx="7" transform="rotate(-4 691 80)"/>
+    <rect x="684" y="28" width="70" height="100" rx="7" transform="rotate(10 719 78)"/>
+  </g>
+  <g stroke="#38BDF8" stroke-width="1.3" opacity="0.09">
+    <rect x="640" y="46" width="46" height="14" rx="2" transform="rotate(-16 663 86)"/>
+    <rect x="668" y="40" width="46" height="14" rx="2" transform="rotate(-4 691 80)"/>
+    <rect x="696" y="38" width="46" height="14" rx="2" transform="rotate(10 719 78)"/>
+    <polygon points="720,792 744,806 744,834 720,848 696,834 696,806"/>
+    <path d="M744 820h36"/>
+    <path d="M696 820h-36"/>
+  </g>
+  <g stroke="#9146FF" stroke-width="1.6" opacity="0.10">
+    <rect x="628" y="768" width="70" height="100" rx="7" transform="rotate(14 663 818)"/>
+    <rect x="656" y="774" width="70" height="100" rx="7" transform="rotate(2 691 824)"/>
+    <rect x="684" y="776" width="70" height="100" rx="7" transform="rotate(-12 719 826)"/>
+  </g>
+  <g stroke="#38BDF8" stroke-width="1.5" stroke-linecap="square" opacity="0.10">
+    <path d="M668 168V148h20"/>
+    <path d="M772 168V148h-20"/>
+    <path d="M668 732v20h20"/>
+    <path d="M772 732v20h-20"/>
+  </g>
+
+  <!-- Tactical reticle / crosshair rings around the hub -->
+  <g stroke="#9146FF" stroke-width="1.5" opacity="0.09">
+    <circle cx="720" cy="450" r="248"/>
+    <circle cx="720" cy="450" r="292"/>
+    <path d="M720 138v36"/>
+    <path d="M720 726v36"/>
+    <path d="M408 450h36"/>
+    <path d="M996 450h36"/>
+  </g>
+  <g stroke="#38BDF8" stroke-width="1.4" opacity="0.10">
+    <circle cx="720" cy="450" r="270"/>
+    <path d="M720 168v18"/>
+    <path d="M720 714v18"/>
+    <path d="M438 450h18"/>
+    <path d="M984 450h18"/>
+    <path d="M528 258l16 16"/>
+    <path d="M912 258l-16 16"/>
+    <path d="M528 642l16-16"/>
+    <path d="M912 642l-16-16"/>
+  </g>
+  <g stroke="#9146FF" stroke-width="1.2" opacity="0.08">
+    <circle cx="720" cy="450" r="318"/>
+    <path d="M690 132h60"/>
+    <path d="M690 768h60"/>
+    <path d="M402 420v60"/>
+    <path d="M1038 420v60"/>
+  </g>
+</svg>
