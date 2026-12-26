@@ -145,6 +145,11 @@ h1 {
 	box-shadow: 0 8px 22px rgba(255, 0, 0, 0.38);
 }
 
+.button-stack .button-x:hover,
+.button-stack .button-x:focus-visible {
+	box-shadow: 0 8px 22px rgba(255, 255, 255, 0.32);
+}
+
 .button-stack .button-default:hover,
 .button-stack .button-default:focus-visible {
 	box-shadow: 0 8px 22px rgba(37, 99, 235, 0.42);
